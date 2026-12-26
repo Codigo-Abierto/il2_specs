@@ -126,9 +126,10 @@
 
 ## Planes
 
-### <a id="a-20b"></a>[A-20B](planes/a20b.spa.md)
+### [A-20B](planes/a20b.spa.md) <a id="a-20b"></a>
 
-<table><tbody><tr><td style="text-align: center"><a href="https://raw.githubusercontent.com/Codigo-Abierto/il2_specs/refs/heads/main/images/a20b.png"><img src="https://raw.githubusercontent.com/Codigo-Abierto/il2_specs/refs/heads/main/images/a20b.png"></a></td><td width="25%" style="text-align: center"><a href="https://githubusercontent.com"><img src="https://githubusercontent.com"></a></td></tr></tbody></table>
+<table><tbody><tr><td style="text-align: center"><a href="https://raw.githubusercontent.com/Codigo-Abierto/il2_specs/refs/heads/main/images/a20b.png"><img src="https://raw.githubusercontent.com/Codigo-Abierto/il2_specs/refs/heads/main/images/a20b.png"></a></td><td width="25%" style="text-align: center"><a href="https://raw.githubusercontent.com/Codigo-Abierto/il2_specs/refs/heads/main/pilots_notes/a20b.png"><img src="https://raw.githubusercontent.com/Codigo-Abierto/il2_specs/refs/heads/main/pilots_notes/a20b.png"></a></td></tr></tbody></table>
+
 
 
 ### [Airco D.H.2](planes/aircodh2.spa.md)
